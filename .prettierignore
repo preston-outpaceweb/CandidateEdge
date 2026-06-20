@@ -1,0 +1,16 @@
+# Generated / vendored — do not format
+pnpm-lock.yaml
+**/dist/**
+**/.next/**
+**/.turbo/**
+**/.sst/**
+**/coverage/**
+**/*.tsbuildinfo
+
+# Large planning artifacts (authored as exports, not source)
+*.html
+recon-deck.md
+candidate-edge-prd-deck.md
+
+# Python is formatted by ruff, not prettier
+**/*.py

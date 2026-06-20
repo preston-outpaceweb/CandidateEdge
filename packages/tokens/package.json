@@ -1,0 +1,25 @@
+{
+  "name": "@candidate-edge/tokens",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Candidate Edge design tokens — the typed single source of truth that generates the two-theme CSS variable system.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "types": "./src/index.ts",
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "clean": "rm -rf dist .turbo coverage *.tsbuildinfo"
+  },
+  "devDependencies": {
+    "@candidate-edge/eslint-config": "workspace:*",
+    "@types/node": "catalog:",
+    "eslint": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

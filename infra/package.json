@@ -1,0 +1,20 @@
+{
+  "name": "@candidate-edge/infra",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SST v3 (ion) infrastructure as code for Candidate Edge — authored and review-ready, deployed only behind an explicit, credentialed gate (ADR-0003, EP-02).",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "clean": "rm -rf .sst .turbo .open-next sst-env.d.ts"
+  },
+  "devDependencies": {
+    "@candidate-edge/eslint-config": "workspace:*",
+    "@types/aws-lambda": "^8.10.147",
+    "@types/node": "catalog:",
+    "eslint": "catalog:",
+    "sst": "catalog:",
+    "typescript": "catalog:"
+  }
+}

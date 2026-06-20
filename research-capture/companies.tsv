@@ -1,0 +1,15 @@
+# One real company per archetype. KEEP THE TAB SEPARATORS (this is a TSV).
+# Leave the ticker column blank (empty, but keep the tab) for private companies.
+# Columns:  archetype <TAB> name <TAB> ticker <TAB> domain
+#
+# Archetype guide (data-availability gradient — see README):
+#   fortune500 = public, SEC filer, data-rich (exercises EDGAR + dedup/ranking)
+#   series_d   = late-stage private, well-covered by news/site
+#   series_a   = early, sparse press, founder-led
+#   angel      = very early, almost no structured data
+#   stealth    = essentially nothing public (exercises the thin-data fallback)
+fortune500	REPLACE_ME	REPLACE_TICKER	example.com
+series_d	REPLACE_ME		example.com
+series_a	REPLACE_ME		example.com
+angel	REPLACE_ME		example.com
+stealth	REPLACE_ME		example.com

@@ -1,0 +1,32 @@
+{
+  "name": "@candidate-edge/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Candidate Edge — Next.js App Router app shell + agency/candidate landing pages.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf .next .turbo *.tsbuildinfo"
+  },
+  "dependencies": {
+    "@candidate-edge/config": "workspace:*",
+    "@candidate-edge/tokens": "workspace:*",
+    "@candidate-edge/types": "workspace:*",
+    "@candidate-edge/ui": "workspace:*",
+    "next": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "devDependencies": {
+    "@candidate-edge/eslint-config": "workspace:*",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "eslint": "catalog:",
+    "typescript": "catalog:"
+  }
+}

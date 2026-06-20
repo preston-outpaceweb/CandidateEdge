@@ -1,0 +1,40 @@
+.wordmark {
+  display: inline-flex;
+  flex-direction: column;
+  font-family: var(--font-sans);
+  line-height: 0.84;
+  letter-spacing: -0.03em;
+  user-select: none;
+}
+
+.top {
+  font-weight: 500;
+  color: var(--fg);
+}
+
+.bottom {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* Size variants (top/bottom px per handoff wordmark sizes). */
+.nav .top {
+  font-size: 13px;
+}
+.nav .bottom {
+  font-size: 19px;
+}
+
+.footer .top {
+  font-size: 13px;
+}
+.footer .bottom {
+  font-size: 18px;
+}
+
+.hero .top {
+  font-size: 15px;
+}
+.hero .bottom {
+  font-size: 24px;
+}

@@ -1,0 +1,15 @@
+# Normalize line endings to LF on checkin; check out as-is.
+* text=auto eol=lf
+
+# Lockfiles and generated artifacts are not meaningful in diffs/merges.
+pnpm-lock.yaml -diff linguist-generated
+*.snap -diff
+
+# Treat known binary types as binary.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.woff binary
+*.woff2 binary

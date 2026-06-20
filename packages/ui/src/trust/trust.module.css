@@ -1,0 +1,123 @@
+/* ---- CitationChip ---- */
+.citationChip {
+  font-family: var(--font-mono);
+  font-size: 0.62em;
+  font-weight: 600;
+  vertical-align: super;
+  line-height: 0;
+  color: var(--accent);
+  cursor: help;
+  margin-left: 1px;
+}
+
+/* ---- SourceDot ---- */
+.sourceDot {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  flex: none;
+}
+
+/* ---- StatusPill ---- */
+.statusPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  border: 1px solid currentColor;
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.statusPill .glyph {
+  font-size: 9px;
+  line-height: 1;
+}
+
+/* ---- EstimateTag ---- */
+.estimateTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 6px;
+  border-radius: var(--radius-chip);
+  border: 1px solid currentColor;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.estimateEstimate {
+  color: var(--accent);
+}
+.estimateUnverified {
+  color: var(--rose);
+}
+
+/* ---- UnverifiedText ---- */
+.unverified {
+  text-decoration: underline dotted var(--rose);
+  text-underline-offset: 3px;
+  cursor: help;
+}
+
+/* ---- WontGuessCallout ---- */
+.wontGuess {
+  display: block;
+  border: 1px solid var(--accent-line);
+  background: var(--accent-dim);
+  border-radius: var(--radius-tile);
+  padding: 14px 16px;
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+.wontGuess .eyebrow {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+/* ---- AskInRoomFooter ---- */
+.askFooter {
+  border-top: 1px solid var(--line);
+  margin-top: 16px;
+  padding-top: 12px;
+}
+.askFooter .eyebrow {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.askFooter ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.askFooter li {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--muted);
+}

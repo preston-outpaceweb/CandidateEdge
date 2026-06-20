@@ -1,0 +1,19 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    // SST generates `sst-env.d.ts` (typed resource links) into this package at
+    // `sst dev`/`sst deploy` time. It does not exist until then, so we do not
+    // fail typecheck on its absence; when present it is picked up via `include`.
+    "types": ["node"],
+
+    // SST config patterns reference ambient globals ($config, $app, sst, aws,
+    // $util) that come from `sst/platform/config.d.ts` once `sst` is installed.
+    // The shared base keeps strict on; we only relax the "unused" guards because
+    // module-scoped infra resources are created for their side effects and may
+    // not all be referenced locally.
+    "noUnusedLocals": false,
+    "noUnusedParameters": false
+  },
+  "include": ["sst.config.ts", "src/**/*.ts", "src/**/*.d.ts", "sst-env.d.ts"],
+  "exclude": ["node_modules", ".sst", ".turbo", ".open-next"]
+}

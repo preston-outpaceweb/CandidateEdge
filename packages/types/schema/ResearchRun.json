@@ -1,0 +1,88 @@
+{
+  "$ref": "#/definitions/ResearchRun",
+  "definitions": {
+    "ResearchRun": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "workspaceId": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "queued",
+            "running",
+            "grounded",
+            "partial",
+            "failed"
+          ]
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "section": {
+                "type": "string",
+                "enum": [
+                  "snapshot",
+                  "financials",
+                  "products",
+                  "leadership",
+                  "news",
+                  "culture",
+                  "competitors"
+                ]
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "pending",
+                  "reading",
+                  "done",
+                  "thin"
+                ]
+              },
+              "sourceCount": {
+                "type": "integer",
+                "minimum": 0,
+                "default": 0
+              }
+            },
+            "required": [
+              "section",
+              "status"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "sourceCount": {
+          "type": "integer",
+          "minimum": 0,
+          "default": 0
+        },
+        "startedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "finishedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "workspaceId",
+        "status"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

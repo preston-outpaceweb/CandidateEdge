@@ -1,0 +1,21 @@
+{
+  "name": "@candidate-edge/eslint-config",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared ESLint flat config for Candidate Edge packages and apps.",
+  "exports": {
+    ".": "./index.js",
+    "./next": "./next.js"
+  },
+  "files": ["index.js", "next.js"],
+  "dependencies": {
+    "@eslint/js": "catalog:",
+    "eslint-config-prettier": "catalog:",
+    "globals": "catalog:",
+    "typescript-eslint": "catalog:"
+  },
+  "peerDependencies": {
+    "eslint": "catalog:"
+  }
+}
